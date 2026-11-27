@@ -48,7 +48,7 @@ Assert.areEqual(await couponCodeTextField.getPlaceholder(), 'Coupon code');
 async () => Assert.isTrue(await updateCart.isDisabled())
 ```
 Here we assert that the apply coupon button is visible on the page. On fail the following message is displayed:
-```
+```text
 Expected :true
 Actual   :false
 ```

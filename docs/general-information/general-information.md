@@ -37,7 +37,7 @@ To execute your tests via command line in Continues Integration (CI), you can us
 2. Open the CMD there.
 3. Execute the following command:
 
-```
+```bash
 bellatrix <path>
 ```
 where `<path>` is an optional argument for a path to the tests folder, either relative or absolute.

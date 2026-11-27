@@ -1,0 +1,18 @@
+# Pages whose examples exist only inside <!-- --> comments (not yet written for TypeScript).
+# The shared layout (_layouts/default.html) shows "Not yet available for TypeScript — see the C# version" on them,
+# linking to the same page in the C# docs. Remove a page from this list once its TypeScript examples are written.
+# page url in these docs: path of the same page in the C# docs (https://docs.bellatrix.solutions)
+/web-automation/bdd-logging/: /web-automation/bdd-logging/
+/web-automation/extensibility-add-new-component-wait-methods/: /web-automation/extensibility-add-new-element-wait-methods/
+/web-automation/extensibility-add-new-find-locators/: /web-automation/extensibility-add-new-find-locators/
+/web-automation/extensibility-component-action-hooks/: /web-automation/extensibility-element-action-hooks/
+/web-automation/extensibility-custom-test-workflow-plugins/: /web-automation/extensibility-custom-test-workflow-plugins/
+/web-automation/extensibility-extend-common-services/: /web-automation/extensibility-extend-common-services/
+/web-automation/extensibility-extend-existing-components-extension-methods/: /web-automation/extensibility-extend-existing-elements-extension-methods/
+/web-automation/extensibility-extend-existing-components/: /web-automation/extensibility-extend-existing-elements-child-elements/
+/web-automation/extensibility-test-workflow-hooks/: /web-automation/extensibility-test-workflow-hooks/
+/web-automation/layout-testing/: /web-automation/layout-testing/
+/web-automation/locate-and-wait-for-components/: /web-automation/locate-and-wait-elements/
+/web-automation/logging/: /web-automation/logging/
+/web-automation/troubleshooting-full-page-screenshots-on-fail/: /web-automation/troubleshooting-full-page-screenshots-on-fail/
+/web-automation/troubleshooting-video-recording/: /web-automation/troubleshooting-video-recording/
