@@ -28,7 +28,7 @@ Simple Installation
 
 4. In order to run the sample tests, navigate to the example folder with terminal and type `npm run test`.
 5. You can try to write a simple test yourself.
-6. For an in-depth revision of all framework features you can check the [**official documentation**](http://docs.javascript.bellatrix.solutions/web-automation/)
+6. For an in-depth revision of all framework features you can check the [**official documentation**](https://docs.javascript.bellatrix.solutions/web-automation/)
 
 Release Strategy
 --------
@@ -38,7 +38,7 @@ Our project uses [Semantic Versioning](https://semver.org/) (SemVer) for clear a
 
 **Tags and Releases**
 -   **Tags:** We create Git tags for each release to mark specific points in the project's history, making it easier for users to switch between versions.
--   **Release Notes:** Detailed notes accompany [each release](https://bellatrix.solutions/roadmap/release-3-9-0-0-lyra/), highlighting new features, bug fixes, and any breaking changes.
+-   **Release Notes:** Detailed notes accompany [each release](https://bellatrix.solutions/roadmap/), highlighting new features, bug fixes, and any breaking changes.
 
 
 **Accessing Releases**
@@ -51,7 +51,7 @@ To leverage a specific version of BELLATRIX in your project, you can add it as a
 **Navigate to Your Project Directory:** Open a terminal and change to the directory where your project is located.
 **Add BELLATRIX as a Submodule:** Use the following Git command to add BELLATRIX as a submodule to your project:
 ```
-git submodule add https://github.com/BELLATRIX-Library/BELLATRIX.git path/to/submodule
+git submodule add https://github.com/AutomateThePlanet/BELLATRIX-JavaScript.git path/to/submodule
 ``` 
 Replace `path/to/submodule` with the relative path within your project where you'd like the BELLATRIX submodule to reside.
 **Initialize and Clone the Submodule:** If you're adding the submodule for the first time, initialize your local configuration file and clone the BELLATRIX repository as follows:
