@@ -23,7 +23,7 @@ The full guide is at [bellatrix.solutions/agent](https://bellatrix.solutions/age
 Install the CLI
 ---------------
 Once per machine. The CLI is a .NET tool, so you need the .NET SDK 8 or later even for TypeScript projects. It is the [Bellatrix.Cli](https://www.nuget.org/packages/Bellatrix.Cli) package on NuGet:
-```
+```bash
 dotnet tool install -g Bellatrix.Cli
 bellatrix --version
 ```
@@ -32,7 +32,7 @@ The last command prints the version, for example `{"version":"3.2.0"}`. For web,
 Set Up Your Agent
 -----------------
 In the root of your test repository, run:
-```
+```bash
 bellatrix init --agent claude --language typescript --domains web
 ```
 Replace `claude` with your agent. `init` writes the BELLATRIX skills and helper agents into your repository, in your agent's own layout. Supported agents: [Support matrix](https://bellatrix.solutions/agent/support-matrix/). All options: [Set up your agent](https://bellatrix.solutions/agent/init/).
@@ -40,7 +40,7 @@ Replace `claude` with your agent. `init` writes the BELLATRIX skills and helper 
 Set Up the npm Project
 ----------------------
 The skills target `@bellatrix/web`. It is not on npm yet. Reference a BELLATRIX-JavaScript checkout with `file:` dependencies:
-```
+```json
 "devDependencies": {
   "@bellatrix/core": "file:../BELLATRIX-JavaScript/@bellatrix/core",
   "@bellatrix/web": "file:../BELLATRIX-JavaScript/@bellatrix/web",
@@ -48,16 +48,22 @@ The skills target `@bellatrix/web`. It is not on npm yet. Reference a BELLATRIX-
 }
 ```
 and add this line to `.npmrc`, so npm copies the packages instead of linking them:
-```
+```ini
 install-links=true
 ```
 
 Ask Your Agent
 --------------
 Then ask your agent, for example:
-- *Write a BELLATRIX test for the login page: sign in with a valid user and check the account name.*
-- *Automate TC-2001.*
-- *Open the login page first and show me the locators you found.*
+```prompt
+Write a BELLATRIX test for the login page: sign in with a valid user and check the account name.
+```
+```prompt
+Automate TC-2001.
+```
+```prompt
+Open the login page first and show me the locators you found.
+```
 
 See [Automate a test case](https://bellatrix.solutions/agent/automate-test-case/) for how to write the test case and what the agent does with it.
 
