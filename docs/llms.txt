@@ -51,7 +51,7 @@ Supported test runners: vitest, jasmine, mocha, jest and playwright (set in the 
 
 ## Coming soon
 
-The Android, iOS, desktop and product integration sections of these docs are placeholders ("Coming Soon"); see the [C# documentation](https://docs.bellatrix.solutions/) or the [Java documentation](https://docs.java.bellatrix.solutions/) for those platforms.
+The Android, iOS, desktop and product integration sections of these docs are placeholders ("Coming Soon"); see the [C# documentation](https://docs.bellatrix.solutions/overview/) or the [Java documentation](https://docs.java.bellatrix.solutions/overview/) for those platforms.
 
 ## BELLATRIX Agent and release notes
 
@@ -63,8 +63,8 @@ The Android, iOS, desktop and product integration sections of these docs are pla
 ## Other BELLATRIX sites
 
 - [BELLATRIX website](https://bellatrix.solutions/): features, AI agent guides, roadmap and release notes ([llms.txt](https://bellatrix.solutions/llms.txt))
-- [C# documentation](https://docs.bellatrix.solutions/): BELLATRIX for C# (.NET) ([llms.txt](https://docs.bellatrix.solutions/llms.txt))
-- [Java documentation](https://docs.java.bellatrix.solutions/): BELLATRIX for Java ([llms.txt](https://docs.java.bellatrix.solutions/llms.txt))
+- [C# documentation](https://docs.bellatrix.solutions/overview/): BELLATRIX for C# (.NET) ([llms.txt](https://docs.bellatrix.solutions/llms.txt))
+- [Java documentation](https://docs.java.bellatrix.solutions/overview/): BELLATRIX for Java ([llms.txt](https://docs.java.bellatrix.solutions/llms.txt))
 - [BELLATRIX on GitHub (C#)](https://github.com/AutomateThePlanet/BELLATRIX): source code and releases of the C# framework
 - [BELLATRIX-Java on GitHub](https://github.com/AutomateThePlanet/BELLATRIX-Java): source code and releases of the Java framework
 - [BELLATRIX-JavaScript on GitHub](https://github.com/AutomateThePlanet/BELLATRIX-JavaScript): source code and releases of the JavaScript / TypeScript framework
