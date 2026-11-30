@@ -1,4 +1,5 @@
 ---
+seo_description: "Overview of BELLATRIX for TypeScript: an open-source test automation framework for web tests on Playwright, with an AI coding agent for writing tests."
 layout: default
 title:  "Overview"
 excerpt: "All You Need to Write Maintainable Regression Tests"

@@ -1,4 +1,6 @@
 ---
+seo_title: "BELLATRIX JavaScript Docs: Test Automation Framework"
+seo_description: "Official BELLATRIX docs for JavaScript and TypeScript: write maintainable web regression tests with Playwright and vitest, jest, mocha or jasmine."
 # same content as /overview/ (the page the navigation links): canonical and og:url point there (_includes/head-seo.html)
 canonical_url: /overview/
 layout: default
