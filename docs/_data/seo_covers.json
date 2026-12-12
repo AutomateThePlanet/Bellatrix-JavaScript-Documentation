@@ -1,0 +1,61 @@
+{
+ "/overview/": [
+  "Covers BELLATRIX test automation framework."
+ ],
+ "/general-information/": [
+  "Covers simple installation, running tests through BELLATRIX CLI and supported code editors.",
+  "Covers simple installation and running tests through BELLATRIX CLI.",
+  "Covers simple installation."
+ ],
+ "/general-information/usage/": [
+  "Covers simple installation, release strategy and checking out a specific tag (release version).",
+  "Covers simple installation and release strategy.",
+  "Covers simple installation."
+ ],
+ "/general-information/system-requirements/": [
+  "Covers Node.js version and supported code editors.",
+  "Covers Node.js version."
+ ],
+ "/general-information/contributing/": [
+  "Covers contributing to our project, making changes, submitting contributions and code review.",
+  "Covers contributing to our project, making changes and submitting contributions.",
+  "Covers contributing to our project and making changes.",
+  "Covers contributing to our project."
+ ],
+ "/use-with-ai-agents/": [
+  "Covers install the CLI, set up your agent, set up the npm project and ask your agent.",
+  "Covers install the CLI, set up your agent and set up the npm project.",
+  "Covers install the CLI and set up your agent.",
+  "Covers install the CLI."
+ ],
+ "/web-automation/": [
+  "Covers wait for components, cookies service, 30+ web components and switching between Playwright and Selenium.",
+  "Covers wait for components, cookies service and 30+ web components.",
+  "Covers wait for components and cookies service.",
+  "Covers wait for components."
+ ],
+ "/web-automation/locate-components/": [
+  "Covers available create methods, create().byIdEndingWith, create().byTag and create().byId.",
+  "Covers available create methods, create().byIdEndingWith and create().byTag.",
+  "Covers available create methods and create().byIdEndingWith.",
+  "Covers available create methods."
+ ],
+ "/web-automation/wait-for-components/": [
+  "Covers all available toBe methods, toExist, toBeVisible and toBeClickable.",
+  "Covers all available toBe methods, toExist and toBeVisible.",
+  "Covers all available toBe methods and toExist.",
+  "Covers all available toBe methods."
+ ],
+ "/web-automation/web-components/": [
+  "Covers full list of all supported web components."
+ ],
+ "/web-automation/page-objects/": [
+  "Covers non-page-object test example, how to create BELLATRIX page object, page object example and page methods file.",
+  "Covers non-page-object test example, how to create BELLATRIX page object and page object example.",
+  "Covers non-page-object test example and how to create BELLATRIX page object.",
+  "Covers non-page-object test example."
+ ],
+ "/web-automation/execute-tests-grid/": [
+  "Covers configuration."
+ ]
+}
