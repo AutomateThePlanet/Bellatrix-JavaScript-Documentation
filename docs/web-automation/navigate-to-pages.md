@@ -26,7 +26,7 @@ class ProductPurchaseTests extends WebTest {
     }
 
     @Test
-    public void blogPageOpened_When_PromotionsButtonClicked() {
+    async blogPageOpened_When_PromotionsButtonClicked() {
         await this.app.navigation.navigate('http://demos.bellatrix.solutions/');
 
         const blogLink = this.app.create(Anchor).byLinkText('Blog');
